@@ -1,0 +1,524 @@
+﻿
+/* ============================================
+   ANTYCZNA KSIĘGA REGULAMINU
+   Style ograniczone wyłącznie do strony Rules
+============================================ */
+
+/* GŁÓWNY KONTENER */
+
+.page .book-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: 790px;
+    margin: 25px auto 50px;
+    padding: 45px 0 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient( ellipse at center, rgba(180, 147, 85, 0.13), transparent 68% );
+    overflow: visible;
+}
+
+/* KSIĄŻKA */
+
+.page .rules-book {
+    position: relative;
+    margin: 0 auto;
+    filter: drop-shadow(0 25px 22px rgba(0, 0, 0, 0.24)) drop-shadow(0 5px 8px rgba(0, 0, 0, 0.15));
+}
+
+/* POJEDYNCZA STRONA */
+
+/*.page .book-page {*/
+   /* position: relative;*/
+    /*width: 100%;
+    height: 100%;
+    box-sizing: border-box;*/
+
+ /*   animation: none;
+    transition: none;
+    transform: none;*/
+    /*   position: relative;*/
+    /*  width: 100%;
+    height: 100%;*/
+    /*overflow: hidden;
+    color: #393126;
+    background: radial-gradient( ellipse at 50% 40%, rgba(255, 255, 255, 0.48), transparent 75% ), linear-gradient( 90deg, #dfd0b3 0%, #f2e8d4 8%, #f8f0df 50%, #f0e5cf 100% );
+    border: 1px solid #c5b18a;
+    box-shadow: inset 0 0 30px rgba(119, 88, 43, 0.12), inset 0 0 4px rgba(119, 88, 43, 0.2);*/
+    /**/
+/*}*/
+
+.page .book-page {
+    overflow: hidden;
+    box-sizing: border-box;
+    color: #393126;
+    background: radial-gradient( ellipse at 50% 40%, rgba(255, 255, 255, 0.48), transparent 75% ), linear-gradient( 90deg, #dfd0b3 0%, #f2e8d4 8%, #f8f0df 50%, #f0e5cf 100% );
+    border: 1px solid #c5b18a;
+    box-shadow: inset 0 0 30px rgba(119, 88, 43, 0.12), inset 0 0 4px rgba(119, 88, 43, 0.2);
+}
+    /* OZDOBNA RAMKA */
+
+    .page .book-page::before {
+        content: "";
+        position: absolute;
+        inset: 14px;
+        border: 1px solid rgba(164, 129, 70, 0.38);
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    /* DELIKATNA DRUGA RAMKA */
+
+    .page .book-page::after {
+        content: "";
+        position: absolute;
+        inset: 19px;
+        border: 1px solid rgba(164, 129, 70, 0.12);
+        pointer-events: none;
+        z-index: 1;
+    }
+
+/* ZAWARTOŚĆ STRONY */
+
+.page .book-page-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    padding: 48px 42px 65px;
+    box-sizing: border-box;
+    overflow: hidden;
+    scrollbar-width: none;
+}
+
+    .page .book-page-content::-webkit-scrollbar {
+        display: none;
+    }
+
+    .page .book-page-content::-webkit-scrollbar {
+        width: 5px;
+    }
+
+    .page .book-page-content::-webkit-scrollbar-thumb {
+        background: #b49355;
+        border-radius: 5px;
+    }
+
+/* NAGŁÓWKI ROZDZIAŁÓW */
+
+.page .book-page h3 {
+    position: relative;
+    margin: 0 0 30px;
+    padding: 0 0 22px;
+    color: #765627;
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+    border-bottom: 1px solid #c7ad7b;
+}
+
+    /* OZDOBNY SEPARATOR */
+
+    .page .book-page h3::after {
+        content: "✦  ✧  ✦";
+        position: absolute;
+        bottom: -11px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 0 12px;
+        color: #b49355;
+        background: #f5ecd9;
+        font-size: 13px;
+        letter-spacing: 4px;
+        white-space: nowrap;
+    }
+
+/* LISTA GŁÓWNA */
+
+.page .book-page ol {
+    margin: 0;
+    padding-left: 23px;
+    color: #494237;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+/* ELEMENTY LISTY */
+
+.page .book-page li {
+    padding-left: 5px;
+    margin-bottom: 12px;
+}
+
+    .page .book-page li::marker {
+        color: #a17d40;
+        font-weight: 700;
+    }
+
+/* LISTY ZAGNIEŻDŻONE */
+
+.page .book-page ul {
+    padding-left: 22px;
+    margin: 8px 0;
+}
+
+    .page .book-page ul li {
+        margin-bottom: 4px;
+    }
+
+/* NUMER STRONY */
+
+.page .book-page-number {
+    position: absolute;
+    z-index: 3;
+    bottom: 23px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: #9c8050;
+    font-family: var(--serif);
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+/* LEWA STRONA KSIĄŻKI */
+
+.page .rules-book .stf__item--left .book-page {
+    background: linear-gradient( 90deg, #f8f0df 0%, #f0e5cf 88%, #d8c6a4 100% );
+}
+
+/* PRAWA STRONA KSIĄŻKI */
+
+.page .rules-book .stf__item--right .book-page {
+    background: linear-gradient( 90deg, #d8c6a4 0%, #f0e5cf 12%, #f8f0df 100% );
+}
+
+/* ŚRODKOWY GRZBIET – CIENIE */
+
+.page .rules-book .stf__item--left .book-page {
+    box-shadow: inset -20px 0 24px -20px rgba(0, 0, 0, 0.5), inset 0 0 20px rgba(119, 88, 43, 0.08);
+}
+
+.page .rules-book .stf__item--right .book-page {
+    box-shadow: inset 20px 0 24px -20px rgba(0, 0, 0, 0.5), inset 0 0 20px rgba(119, 88, 43, 0.08);
+}
+
+/* KONTENER ANIMACJI */
+
+.page .rules-book .stf__parent {
+    margin: auto;
+}
+
+.page .rules-book .stf__block {
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.12);
+}
+
+/* STREFY PRZEWRACANIA STRON */
+
+.page .book-hover-left,
+.page .book-hover-right {
+    position: absolute;
+    top: 45px;
+    bottom: 75px;
+    width: 35px;
+    z-index: 20;
+    cursor: pointer;
+}
+
+.page .book-hover-left {
+    left: calc(50% - 535px);
+}
+
+.page .book-hover-right {
+    right: calc(50% - 535px);
+}
+
+    /* EFEKT NAJECHANIA NA KRAWĘDŹ */
+
+    .page .book-hover-left:hover,
+    .page .book-hover-right:hover {
+        background: linear-gradient( 90deg, transparent, rgba(180, 147, 85, 0.12), transparent );
+    }
+
+/* ============================================
+   RESPONSYWNOŚĆ KSIĄŻKI
+============================================ */
+
+@media (max-width: 1100px) {
+
+    .page .book-wrapper {
+        min-height: auto;
+        padding: 35px 0 55px;
+    }
+
+    .page .book-hover-left,
+    .page .book-hover-right {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .page .book-wrapper {
+        min-height: auto;
+        padding: 20px 0 35px;
+    }
+
+    .page .book-page-content {
+        padding: 30px 24px 55px;
+    }
+
+    .page .book-page h3 {
+        font-size: 15px;
+        margin-bottom: 22px;
+    }
+
+    .page .book-page ol {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .page .book-page li {
+        margin-bottom: 9px;
+    }
+
+    .page .book-page::before {
+        inset: 9px;
+    }
+
+    .page .book-page::after {
+        inset: 13px;
+    }
+}
+
+
+/* ============================================
+   RESPONSYWNA KSIĄŻKA
+============================================ */
+
+/* DESKTOP */
+
+.page .book-wrapper {
+    width: 100%;
+    max-width: 1280px;
+    min-height: 790px;
+    margin: 25px auto 50px;
+    padding: 45px 20px 75px;
+    box-sizing: border-box;
+}
+
+.page .rules-book {
+    width: 100%;
+    max-width: 1240px;
+    height: 680px;
+    margin: 0 auto;
+}
+
+/* TABLETY */
+
+@media (max-width: 1100px) {
+
+    .page .book-wrapper {
+        width: 100%;
+        min-height: auto;
+        padding: 30px 16px 45px;
+    }
+
+    .page .rules-book {
+        width: 100%;
+        height: min(75vh, 650px);
+        min-height: 450px;
+    }
+
+    .page .book-hover-left,
+    .page .book-hover-right {
+        display: none;
+    }
+}
+
+/* TELEFONY */
+
+@media (max-width: 600px) {
+
+    .page .book-wrapper {
+        width: 100%;
+        min-height: auto;
+        margin: 10px auto 30px;
+        padding: 15px 10px 30px;
+        overflow: hidden;
+    }
+
+    .page .rules-book {
+        width: 100%;
+        height: min(76vh, 620px);
+        min-height: 420px;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .page .book-page {
+        border-radius: 2px;
+    }
+
+    .page .book-page-content {
+        padding: 30px 20px 55px;
+        overflow-y: auto;
+    }
+
+    .page .book-page h3 {
+        font-size: 15px;
+        line-height: 1.4;
+        margin-bottom: 22px;
+        padding-bottom: 18px;
+    }
+
+    .page .book-page ol {
+        font-size: 11px;
+        line-height: 1.65;
+        padding-left: 20px;
+    }
+
+    .page .book-page li {
+        margin-bottom: 9px;
+        padding-left: 3px;
+    }
+
+    .page .book-page ul {
+        padding-left: 17px;
+    }
+
+    .page .book-page-number {
+        bottom: 17px;
+        font-size: 11px;
+    }
+
+    .page .book-page::before {
+        inset: 9px;
+    }
+
+    .page .book-page::after {
+        inset: 13px;
+    }
+}
+
+/* BARDZO WĄSKIE TELEFONY */
+
+@media (max-width: 360px) {
+
+    .page .book-wrapper {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .page .book-page-content {
+        padding: 26px 15px 50px;
+    }
+
+    .page .book-page ol {
+        font-size: 10px;
+    }
+
+    .page .book-page h3 {
+        font-size: 14px;
+    }
+}
+
+/* ============================================
+   NAWIGACJA KSIĄŻKI
+============================================ */
+
+.page .book-wrapper {
+    flex-direction: column;
+}
+
+.page .book-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 22px;
+    z-index: 10;
+}
+
+.page .book-nav-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    border: 1px solid #b49355;
+    border-radius: 50%;
+    background: linear-gradient( 145deg, #f8f0df, #e5d3ae );
+    color: #765627;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    line-height: 1;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.13);
+}
+
+    .page .book-nav-button:hover {
+        background: #b49355;
+        color: #fff8e9;
+        transform: scale(1.1);
+        box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .page .book-nav-button:active {
+        transform: scale(0.94);
+    }
+
+.page .book-nav-label {
+    color: #9c8050;
+    font-family: var(--serif);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+/* TELEFONY */
+
+@media (max-width: 600px) {
+    .page .book-navigation {
+        gap: 35px;
+        margin-top: 15px;
+    }
+
+    .page .book-nav-button {
+        width: 48px;
+        height: 48px;
+        font-size: 36px;
+    }
+
+    .page .book-nav-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+}
+
+/* UKRYTY OBSZAR POMIAROWY */
+
+.page .book-measure {
+    position: absolute;
+    top: 0;
+    left: -10000px;
+    visibility: hidden;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+    .page .book-measure .book-page {
+        display: block;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .page .book-measure .book-page-content {
+        overflow: hidden;
+        box-sizing: border-box;
+    }
