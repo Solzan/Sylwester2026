@@ -11,13 +11,13 @@ const questions = [
             { label: "Siłę i dyscyplinę", faction: "sparta" },
             { label: "Honor i sprawiedliwość", faction: "troja" },
             { label: "Władzę i porządek", faction: "olimp" },
-            { label: "Pamięć i równowagę", faction: "podziemia" }
+            { label: "Pamięć i równowagę", faction: "ateny" }
         ]
     },
     {
         question: "Zdaj się na los",
         answers: [
-            { label: "Próba losu", faction: "podziemia" },
+            { label: "Próba losu", faction: "ateny" },
             { label: "Próba losu", faction: "ateny" },
             { label: "Próba losu", faction: "troja" },
             { label: "Próba losu", faction: "olimp" },
@@ -31,7 +31,7 @@ const questions = [
             { label: "Pytam, gdzie jest sala treningowa.", faction: "sparta" },
             { label: "Sprawdzam, czy ktoś nie potrzebuje pomocy.", faction: "troja" },
             { label: "Od razu pytam o wolne miejsce na tronie.", faction: "olimp" },
-            { label: "Najpierw sprawdzam, kto jeszcze dostał zaproszenie.", faction: "podziemia" }
+            { label: "Najpierw sprawdzam, kto jeszcze dostał zaproszenie.", faction: "olimp" }
         ]
     },
     {
@@ -40,7 +40,7 @@ const questions = [
             { label: "Szukam rozwiązania przez rozmowę", faction: "ateny" },
             { label: "Bronię tego, co słuszne", faction: "troja" },
             { label: "Staję do walki", faction: "sparta" },
-            { label: "Czekam na właściwy moment", faction: "podziemia" },
+            { label: "Czekam na właściwy moment", faction: "troja" },
             { label: "Przywracam porządek", faction: "olimp" }
         ]
     },
@@ -51,7 +51,7 @@ const questions = [
             { label: "Wyciągam broń. Nie po to trenowałem całe życie.", faction: "troja" },
             { label: "Próbuję odwrócić jej uwagę, by inni mogli uciec.", faction: "sparta" },
             { label: "Zastanawiam się, czy można ją przekonać do współpracy.", faction: "olimp" },
-            { label: "Pytam, czy zna drogę do Hadesu. Wygląda na dobrze poinformowaną.", faction: "podziemia" }
+            { label: "Pytam, czy zna drogę do Hadesu. Wygląda na dobrze poinformowaną.", faction: "sparta" }
         ]
     },
 
@@ -62,7 +62,7 @@ const questions = [
             { label: "Wojownika", faction: "sparta" },
             { label: "Obrońcy", faction: "troja" },
             { label: "Władcy", faction: "olimp" },
-            { label: "Strażnika tajemnic", faction: "podziemia" }
+            { label: "Strażnika tajemnic", faction: "ateny" }
         ]
     },
    
@@ -74,7 +74,7 @@ const questions = [
             { label: "Jako ten, którego nikt nie zdołał pokonać.", faction: "sparta" },
             { label: "Jako ten, który nie zostawił nikogo w potrzebie.", faction: "troja" },
             { label: "Jako ten, który rozdawał karty.", faction: "olimp" },
-            { label: "Jako legenda, o której nawet śmierć nie zapomniała.", faction: "podziemia" }
+            { label: "Jako legenda, o której nawet śmierć nie zapomniała.", faction: "sparta" }
         ]
     }
 ];
