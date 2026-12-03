@@ -9,7 +9,7 @@ import {
 
 function validateReservation(data) {
     if (!data.first_name?.trim()) {
-        throw new Error("Podaj imiê.");
+        throw new Error("Podaj imiÄ™.");
     }
 
     if (!data.last_name?.trim()) {
@@ -31,7 +31,7 @@ function validateReservation(data) {
     }
 
     if (data.accepted_rules !== true) {
-        throw new Error("Musisz zaakceptowaæ regulamin.");
+        throw new Error("Musisz zaakceptowaÄ‡ regulamin.");
     }
 }
 
@@ -64,11 +64,11 @@ export async function reserveCharacter(data) {
             error.code === "23505" ||
             error.message?.includes("unique_character_reservation")
         ) {
-            throw new Error("Ta postaæ zosta³a ju¿ zarezerwowana.");
+            throw new Error("Ta postaÄ‡ zostaÅ‚a juÅ¼ zarezerwowana.");
         }
 
         if (error.code === "23514") {
-            throw new Error("Nie spe³niono wymagañ rezerwacji.");
+            throw new Error("Nie speÅ‚niono wymagaÅ„ rezerwacji.");
         }
 
         throw error;
