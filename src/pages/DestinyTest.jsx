@@ -95,19 +95,22 @@ export default function DestinyTest() {
         setAnswers(next);
     }
 
-    function finish() {
-        const scores = {};
+function finish() {
+    const scores = {};
 
-        answers.forEach(faction => {
-            scores[faction] = (scores[faction] || 0) + 1;
-        });
+    answers.forEach(faction => {
+        scores[faction] = (scores[faction] || 0) + 1;
+    });
 
-        const winner = Object.entries(scores)
-            .sort((a, b) => b[1] - a[1])[0]?.[0];
+    const winner = Object.entries(scores)
+        .sort((a, b) => b[1] - a[1])[0]?.[0];
 
-        const faction = factions.find(item => item.slug === winner);
-        setResult(faction || null);
-    }
+    // Jeśli wynik to podziemia, przypisz ateny
+    const finalWinner = winner === "podziemia" ? "ateny" : winner;
+
+    const faction = factions.find(item => item.slug === finalWinner);
+    setResult(faction || null);
+}
 
     function restart() {
         setCurrent(0);
